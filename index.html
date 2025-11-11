@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título del proyecto [1] -->
+    <title>100 proyectos js 01 tinder swipe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Contenedor principal que simula el iPhone [1] -->
+    <main>
+        <!-- Sección que representa la página o el cuerpo de la aplicación [1] -->
+        <section>
+            <!-- Cabecera de la aplicación [1] -->
+            <header>
+                <div>
+                    <!-- Logo de Tinder [2] -->
+                    <img src="tinder_logo.png" alt="Tinder Logo">
+                </div>
+            </header>
+            
+            <!-- Contenedor de todas las tarjetas [3] -->
+            <div class="Cards">
+                <!-- Mensaje de advertencia cuando no hay más personas [4] -->
+                <span>no hay más personas cerca de ti. Vuelve a intentarlo más tarde</span>
+                
+                <!-- Tarjeta 2: Leila (Ejemplo de <article> como pieza de información independiente) [5, 6] -->
+                <article>
+                    <img src="Leila.jpg" alt="Leila">
+                    <!-- Contenedor de nombre y edad [7] -->
+                    <div class="Text">
+                        <span>Leila, 27</span>
+                    </div>
+                    <!-- Elementos auxiliares para mostrar la decisión durante el arrastre [7, 8] -->
+                    <div class="Choice like">LIKE</div>
+                    <div class="Choice nope">NOPE</div>
+                </article>
+
+                <!-- Tarjeta 1: Alex [7] -->
+                <article>
+                    <img src="Alex.jpg" alt="Alex">
+                    <div class="Text">
+                        <span>Alex, 25</span>
+                    </div>
+                    <div class="Choice like">LIKE</div>
+                    <div class="Choice nope">NOPE</div>
+                </article>
+            </div>
+
+            <!-- Pie de página con los botones de acción [1] -->
+            <footer>
+                <!-- Los botones deben tener aria Label [9] -->
+                <button class="is-undo" aria-label="Undo"></button>
+                <!-- Botones más grandes usan la clase is-Big [10] -->
+                <button class="is-remove is-Big" aria-label="Remove"></button>
+                <button class="is-star" aria-label="Star"></button>
+                <button class="is-fap is-Big" aria-label="Super Like"></button>
+                <button class="is-zap" aria-label="Zap"></button>
+            </footer>
+        </section>
+    </main>
+    <!-- El código JavaScript se incluiría aquí [11] -->
+</body>
+</html>
